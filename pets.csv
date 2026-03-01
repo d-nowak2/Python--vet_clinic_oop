@@ -1,0 +1,21 @@
+pet_name,animal_type,breed,color,weight,owner_name,owner_email,balance
+Peanut,guinea pig,Peruvian,Black,2.1,Riley Scott,riley.scott@example.com,4.50
+Zoe,dog,Golden Retriever,Golden,58.0,Jasmine Clark,jasmine.clark@example.com,5.50
+Luna,cat,Siamese,Cream,8.1,Brian Chen,brian.chen@example.com,0.00
+Mochi,ferret,Standard,Chocolate,2.3,Omar Reed,omar.reed@example.com,0.00
+Gizmo,guinea pig,Teddy,Gray,2.5,Tyler King,tyler.king@example.com,2.00
+Coco,dog,Poodle,White,13.4,Isaac Turner,isaac.turner@example.com,10.00
+Waffles,guinea pig,Abyssinian,Tan,2.4,Quinn Baker,quinn.baker@example.com,0.00
+Noodle,ferret,Standard,Sable,2.4,Kevin Brooks,kevin.brooks@example.com,0.00
+Poppy,guinea pig,American,Brown/White,2.2,Priya Shah,priya.shah@example.com,8.99
+Rocky,dog,German Shepherd,Black/Tan,78.9,Hannah Lee,hannah.lee@example.com,44.10
+Milo,cat,Domestic Shorthair,Gray,9.8,Alicia Grant,alicia.grant@example.com,12.50
+Snowball,guinea pig,Silkie,White,2.3,Sara Johnson,sara.johnson@example.com,11.25
+Bandit,ferret,Standard,Masked,2.1,Lena Park,lena.park@example.com,7.25
+Pip,ferret,Angora,White,2.6,Marco Silva,marco.silva@example.com,15.00
+Oliver,cat,Maine Coon,Brown Tabby,15.3,Carla Diaz,carla.diaz@example.com,38.25
+Pepper,cat,Bengal,Spotted,10.2,Emily Ross,emily.ross@example.com,6.75
+Nora,cat,Ragdoll,White,11.0,Derek Patel,derek.patel@example.com,19.99
+Daisy,dog,Beagle,Tri-color,24.2,Grace Nguyen,grace.nguyen@example.com,25.00
+Slink,ferret,Standard,Cinnamon,2.0,Nina Evans,nina.evans@example.com,3.00
+Buddy,dog,Labrador Retriever,Yellow,62.5,Frank Miller,frank.miller@example.com,0.0
